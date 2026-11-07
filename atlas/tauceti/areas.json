@@ -1,0 +1,602 @@
+{
+ "areas": [
+  {
+   "id": "math.NT/automorphic",
+   "label": "Automorphic forms, Galois representations and modularity",
+   "short": "Automorphic & Galois reps",
+   "arxiv": "math.NT",
+   "area": "automorphic",
+   "roadmaps": [
+    "TauCetiRoadmap/ModularForms",
+    "TauCetiRoadmap/ThetaSeries"
+   ]
+  },
+  {
+   "id": "math.NT/analytic",
+   "label": "Analytic number theory and arithmetic statistics",
+   "short": "Analytic NT & statistics",
+   "arxiv": "math.NT",
+   "area": "analytic",
+   "roadmaps": [
+    "Completed/EffectiveBounds",
+    "TauCetiRoadmap/ArithmeticDirichletSeries",
+    "TauCetiRoadmap/Chebotarev",
+    "TauCetiRoadmap/DiophantineApproximationAndTranscendence",
+    "TauCetiRoadmap/LFunctions",
+    "TauCetiRoadmap/PrimitivePrimeDivisors",
+    "TauCetiRoadmap/SubspaceTheorem",
+    "TauCetiRoadmap/SuccessiveMinima",
+    "TauCetiRoadmap/ZerosOfLFunctions"
+   ]
+  },
+  {
+   "id": "math.NT/algebraic",
+   "label": "Number fields, local fields and class field theory",
+   "short": "Number fields & CFT",
+   "arxiv": "math.NT",
+   "area": "algebraic",
+   "roadmaps": [
+    "Completed/IntegralLattices",
+    "Completed/LocalGaloisGroups",
+    "Completed/OrthogonalSpinGroups",
+    "TauCetiRoadmap/ClassFieldTheory",
+    "TauCetiRoadmap/ClassicalArithmeticCompletion",
+    "TauCetiRoadmap/EtaleMassFormula",
+    "TauCetiRoadmap/GlobalNumberFields",
+    "TauCetiRoadmap/GlobalQuadraticForms",
+    "TauCetiRoadmap/ImaginaryQuadraticClassNumber",
+    "TauCetiRoadmap/IntegralLattices",
+    "TauCetiRoadmap/LocalFieldsRamification",
+    "TauCetiRoadmap/MassFormula",
+    "TauCetiRoadmap/Multiquadratic",
+    "TauCetiRoadmap/NewtonPolygons",
+    "TauCetiRoadmap/NumberFieldArithmetic",
+    "TauCetiRoadmap/PolynomialGaloisGroups",
+    "TauCetiRoadmap/QuadraticFormInvariants",
+    "TauCetiRoadmap/Rank24LatticeConstructions"
+   ]
+  },
+  {
+   "id": "math.NT/curves",
+   "label": "Elliptic curves, abelian varieties and Diophantine geometry",
+   "short": "Curves & abelian varieties",
+   "arxiv": "math.NT",
+   "area": "curves",
+   "roadmaps": [
+    "Completed/HeightsAndUnits",
+    "TauCetiRoadmap/ECM",
+    "TauCetiRoadmap/EllipticCurves",
+    "TauCetiRoadmap/ModularCurves"
+   ]
+  },
+  {
+   "id": "math.NT/other",
+   "label": "Other number theory",
+   "short": "Other number theory",
+   "arxiv": "math.NT",
+   "area": "other",
+   "roadmaps": [
+    "TauCetiRoadmap/PadicFunctionalAnalysis",
+    "TauCetiRoadmap/PadicMeasuresIwasawaAlgebras"
+   ]
+  },
+  {
+   "id": "math.AG/adic",
+   "label": "Adic, rigid and perfectoid geometry",
+   "short": "Adic & rigid geometry",
+   "arxiv": "math.AG",
+   "area": "adic",
+   "roadmaps": [
+    "TauCetiRoadmap/AdicEtaleGeometry",
+    "TauCetiRoadmap/AdicSpaces",
+    "TauCetiRoadmap/AdicSpacesPartII",
+    "TauCetiRoadmap/AdicSpacesPartIII",
+    "TauCetiRoadmap/AdicSpacesPartIV",
+    "TauCetiRoadmap/PerfectoidSpaces",
+    "TauCetiRoadmap/RestrictedPowerSeries",
+    "TauCetiRoadmap/RigidAnalyticGeometry"
+   ]
+  },
+  {
+   "id": "math.AG/etale",
+   "label": "\u00c9tale and \u2113-adic cohomology",
+   "short": "\u00c9tale cohomology",
+   "arxiv": "math.AG",
+   "area": "etale",
+   "roadmaps": [
+    "TauCetiRoadmap/AbhyankarLemma",
+    "TauCetiRoadmap/EtaleCohomologyFoundations",
+    "TauCetiRoadmap/LocalPurity",
+    "TauCetiRoadmap/PurityOfBranchLocus"
+   ]
+  },
+  {
+   "id": "math.AG/hodge",
+   "label": "Hodge theory and complex algebraic geometry",
+   "short": "Hodge & complex geometry",
+   "arxiv": "math.AG",
+   "area": "hodge",
+   "roadmaps": [
+    "TauCetiRoadmap/ComplexCurveModuli",
+    "TauCetiRoadmap/ComplexTori",
+    "TauCetiRoadmap/HodgeStructures"
+   ]
+  },
+  {
+   "id": "math.AG/birational",
+   "label": "Birational, toric and real algebraic geometry",
+   "short": "Birational, toric & real",
+   "arxiv": "math.AG",
+   "area": "birational",
+   "roadmaps": [
+    "Completed/RealAlgebraicGeometry",
+    "TauCetiRoadmap/AnalyticToricGeometry",
+    "TauCetiRoadmap/RealAnalyticGeometry",
+    "TauCetiRoadmap/SchubertGeometry"
+   ]
+  },
+  {
+   "id": "math.AG/moduli",
+   "label": "Curves, moduli and stacks",
+   "short": "Curves, moduli & stacks",
+   "arxiv": "math.AG",
+   "area": "moduli",
+   "roadmaps": [
+    "TauCetiRoadmap/AlgebraicCurves",
+    "TauCetiRoadmap/BelyiMaps",
+    "TauCetiRoadmap/JacobianChallenge",
+    "TauCetiRoadmap/StableReduction"
+   ]
+  },
+  {
+   "id": "math.AG/foundations",
+   "label": "Schemes, sheaves and foundations",
+   "short": "Schemes & foundations",
+   "arxiv": "math.AG",
+   "area": "foundations",
+   "roadmaps": [
+    "TauCetiRoadmap/AlgebraicVectorBundles",
+    "TauCetiRoadmap/EnhancedDerivedSheaves",
+    "TauCetiRoadmap/FlagVarieties",
+    "TauCetiRoadmap/ReductiveGroups",
+    "TauCetiRoadmap/SchemeAndStackFoundations"
+   ]
+  },
+  {
+   "id": "math.AG/other",
+   "label": "Other algebraic geometry",
+   "short": "Other algebraic geometry",
+   "arxiv": "math.AG",
+   "area": "other",
+   "roadmaps": [
+    "TauCetiRoadmap/Neuromanifolds"
+   ]
+  },
+  {
+   "id": "math.AC",
+   "label": "Commutative Algebra (math.AC)",
+   "short": "Commutative Algebra",
+   "arxiv": "math.AC",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/DerivedModuleAlgebra",
+    "TauCetiRoadmap/FormalLaurentPuiseux",
+    "TauCetiRoadmap/GroebnerGeometry"
+   ]
+  },
+  {
+   "id": "math.RA",
+   "label": "Rings and Algebras (math.RA)",
+   "short": "Rings and Algebras",
+   "arxiv": "math.RA",
+   "area": null,
+   "roadmaps": []
+  },
+  {
+   "id": "math.KT",
+   "label": "K-Theory and Homology (math.KT)",
+   "short": "K-Theory and Homology",
+   "arxiv": "math.KT",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/HopfologicalAlgebra",
+    "TauCetiRoadmap/TopologicalKTheory"
+   ]
+  },
+  {
+   "id": "math.CT",
+   "label": "Category Theory (math.CT)",
+   "short": "Category Theory",
+   "arxiv": "math.CT",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/DGAInfinity",
+    "TauCetiRoadmap/DiagrammaticCoherence"
+   ]
+  },
+  {
+   "id": "math.AT",
+   "label": "Algebraic Topology (math.AT)",
+   "short": "Algebraic Topology",
+   "arxiv": "math.AT",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/AlgebraicTopology",
+    "TauCetiRoadmap/BordismFormalGroups",
+    "TauCetiRoadmap/CharacteristicClasses",
+    "TauCetiRoadmap/ClassifyingSpaces",
+    "TauCetiRoadmap/EllipticCohomology",
+    "TauCetiRoadmap/GeneralizedCohomology",
+    "TauCetiRoadmap/TopologicalSheafCohomology",
+    "TauCetiRoadmap/UniversalCovers"
+   ]
+  },
+  {
+   "id": "math.GT",
+   "label": "Geometric Topology (math.GT)",
+   "short": "Geometric Topology",
+   "arxiv": "math.GT",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/CombinatorialHeegaardFloer",
+    "TauCetiRoadmap/GeometricTopology",
+    "TauCetiRoadmap/KhovanovHomology",
+    "TauCetiRoadmap/MorseNovikov"
+   ]
+  },
+  {
+   "id": "math.GN",
+   "label": "General Topology (math.GN)",
+   "short": "General Topology",
+   "arxiv": "math.GN",
+   "area": null,
+   "roadmaps": []
+  },
+  {
+   "id": "math.MG",
+   "label": "Metric Geometry (math.MG)",
+   "short": "Metric Geometry",
+   "arxiv": "math.MG",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/GeometricMeasureTheory",
+    "TauCetiRoadmap/Isoperimetry"
+   ]
+  },
+  {
+   "id": "math.DG",
+   "label": "Differential Geometry (math.DG)",
+   "short": "Differential Geometry",
+   "arxiv": "math.DG",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/DifferentialGeometry",
+    "TauCetiRoadmap/GeometricCurrents",
+    "TauCetiRoadmap/HopfRinow",
+    "TauCetiRoadmap/LieGroupoidsPoisson",
+    "TauCetiRoadmap/LocalVariationalFieldTheory",
+    "TauCetiRoadmap/MorseTheory",
+    "TauCetiRoadmap/Orbifolds",
+    "TauCetiRoadmap/PositiveScalarCurvature",
+    "TauCetiRoadmap/RiemannianGeometry",
+    "TauCetiRoadmap/SeibergWittenTheory",
+    "TauCetiRoadmap/SmoothBundlesConnections",
+    "TauCetiRoadmap/SpinGeometry",
+    "TauCetiRoadmap/Yamabe"
+   ]
+  },
+  {
+   "id": "math.SG",
+   "label": "Symplectic Geometry (math.SG)",
+   "short": "Symplectic Geometry",
+   "arxiv": "math.SG",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/DGFloer",
+    "TauCetiRoadmap/HamiltonianFloerOperations",
+    "TauCetiRoadmap/HeegaardFloer",
+    "TauCetiRoadmap/SymplecticFieldTheory",
+    "TauCetiRoadmap/SymplecticGeometry",
+    "TauCetiRoadmap/SymplecticGeometry/ContactGeometry",
+    "TauCetiRoadmap/SymplecticGeometry/ConvexityToric",
+    "TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian",
+    "TauCetiRoadmap/SymplecticGeometry/HamiltonianReduction",
+    "TauCetiRoadmap/SymplecticGeometry/IntegrableSystems",
+    "TauCetiRoadmap/TaubesGromov"
+   ]
+  },
+  {
+   "id": "math.DS",
+   "label": "Dynamical Systems (math.DS)",
+   "short": "Dynamical Systems",
+   "arxiv": "math.DS",
+   "area": null,
+   "roadmaps": []
+  },
+  {
+   "id": "math.AP",
+   "label": "Analysis of PDEs (math.AP)",
+   "short": "Analysis of PDEs",
+   "arxiv": "math.AP",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/PDE",
+    "TauCetiRoadmap/PseudodifferentialOperators"
+   ]
+  },
+  {
+   "id": "math.CA",
+   "label": "Classical Analysis and ODEs (math.CA)",
+   "short": "Classical Analysis and ODEs",
+   "arxiv": "math.CA",
+   "area": null,
+   "roadmaps": [
+    "Completed/OrthogonalL2Bases",
+    "TauCetiRoadmap/EllipticIntegrals",
+    "TauCetiRoadmap/TauberianBoundaryConvergence"
+   ]
+  },
+  {
+   "id": "math.CV",
+   "label": "Complex Variables (math.CV)",
+   "short": "Complex Variables",
+   "arxiv": "math.CV",
+   "area": null,
+   "roadmaps": [
+    "Completed/ContourIntegration",
+    "TauCetiRoadmap/AffineMorseLefschetz",
+    "TauCetiRoadmap/ComplexKahlerGeometry",
+    "TauCetiRoadmap/ComplexManifolds",
+    "TauCetiRoadmap/ConformalMapping",
+    "TauCetiRoadmap/FuchsianOrbifolds",
+    "TauCetiRoadmap/Hyperfunctions",
+    "TauCetiRoadmap/QuaternionicAnalysis"
+   ]
+  },
+  {
+   "id": "math.FA",
+   "label": "Functional Analysis (math.FA)",
+   "short": "Functional Analysis",
+   "arxiv": "math.FA",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/BanachAlgebras",
+    "TauCetiRoadmap/BanachSpaceTheory",
+    "TauCetiRoadmap/CompactOperators",
+    "TauCetiRoadmap/OneParameterSemigroups",
+    "TauCetiRoadmap/OperatorTheory/Majorization",
+    "TauCetiRoadmap/OperatorTheory/MatrixSpectralStatistics",
+    "TauCetiRoadmap/OperatorTheory/OperatorIdeals",
+    "TauCetiRoadmap/OperatorTheory/OrthogonalGeometry",
+    "TauCetiRoadmap/OperatorTheory/PolarDecomposition",
+    "TauCetiRoadmap/OperatorTheory/PrincipalAngles",
+    "TauCetiRoadmap/OperatorTheory/SelfAdjointSpectralTheory",
+    "TauCetiRoadmap/OperatorTheory/SpectralSubspacePerturbation",
+    "TauCetiRoadmap/OperatorTheory/ToeplitzOperators"
+   ]
+  },
+  {
+   "id": "math.OA",
+   "label": "Operator Algebras (math.OA)",
+   "short": "Operator Algebras",
+   "arxiv": "math.OA",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/FactorRigidity",
+    "TauCetiRoadmap/FreeProbability",
+    "TauCetiRoadmap/NoncommutativeGeometry",
+    "TauCetiRoadmap/OperatorAlgebraDynamics",
+    "TauCetiRoadmap/QuantumGroups",
+    "TauCetiRoadmap/Subfactors",
+    "TauCetiRoadmap/VonNeumannAlgebras"
+   ]
+  },
+  {
+   "id": "math.SP",
+   "label": "Spectral Theory (math.SP)",
+   "short": "Spectral Theory",
+   "arxiv": "math.SP",
+   "area": null,
+   "roadmaps": []
+  },
+  {
+   "id": "math.OC",
+   "label": "Optimization and Control (math.OC)",
+   "short": "Optimization and Control",
+   "arxiv": "math.OC",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/OptimalTransport"
+   ]
+  },
+  {
+   "id": "math.PR",
+   "label": "Probability (math.PR)",
+   "short": "Probability",
+   "arxiv": "math.PR",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/Exchangeability",
+    "TauCetiRoadmap/FinancialMathematics",
+    "TauCetiRoadmap/MarkovChainsAndRenewal",
+    "TauCetiRoadmap/RandomMatrices",
+    "TauCetiRoadmap/StandardDistributions"
+   ]
+  },
+  {
+   "id": "math.ST",
+   "label": "Statistics Theory (math.ST)",
+   "short": "Statistics Theory",
+   "arxiv": "math.ST",
+   "area": null,
+   "roadmaps": []
+  },
+  {
+   "id": "math.IT",
+   "label": "Information Theory (math.IT)",
+   "short": "Information Theory",
+   "arxiv": "math.IT",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/AlgebraicCodingTheory"
+   ]
+  },
+  {
+   "id": "math.CO",
+   "label": "Combinatorics (math.CO)",
+   "short": "Combinatorics",
+   "arxiv": "math.CO",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/CoboundaryExpansion",
+    "TauCetiRoadmap/DenseGraphLimits",
+    "TauCetiRoadmap/GraphConnectivityAndFlows",
+    "TauCetiRoadmap/Regularity"
+   ]
+  },
+  {
+   "id": "math.LO",
+   "label": "Logic (math.LO)",
+   "short": "Logic",
+   "arxiv": "math.LO",
+   "area": null,
+   "roadmaps": [
+    "Completed/InfinitaryLogic",
+    "TauCetiRoadmap/BorelEquivalenceRelations",
+    "TauCetiRoadmap/ComputabilityTheory",
+    "TauCetiRoadmap/CountableModelCounting",
+    "TauCetiRoadmap/InfinitaryModelExistence"
+   ]
+  },
+  {
+   "id": "math.GR",
+   "label": "Group Theory (math.GR)",
+   "short": "Group Theory",
+   "arxiv": "math.GR",
+   "area": null,
+   "roadmaps": [
+    "Completed/PeripheralActions",
+    "Completed/ProfiniteArithmetic",
+    "Completed/RestrictedProducts",
+    "TauCetiRoadmap/AmenableGroups",
+    "TauCetiRoadmap/CFSGBasicProperties",
+    "TauCetiRoadmap/CFSGStatement",
+    "TauCetiRoadmap/ChevalleyGroups",
+    "TauCetiRoadmap/FiniteGroupExtensionSplitting",
+    "TauCetiRoadmap/FreeGroupsAndLimitGroups",
+    "TauCetiRoadmap/ProfiniteCohomology",
+    "TauCetiRoadmap/ProfiniteProPGroups",
+    "TauCetiRoadmap/SporadicOrders"
+   ]
+  },
+  {
+   "id": "math.QA",
+   "label": "Quantum Algebra (math.QA)",
+   "short": "Quantum Algebra",
+   "arxiv": "math.QA",
+   "area": null,
+   "roadmaps": [
+    "TauCetiRoadmap/PivotalSpherical",
+    "TauCetiRoadmap/TemperleyLieb",
+    "TauCetiRoadmap/TypeAHeckeAlgebras"
+   ]
+  },
+  {
+   "id": "math.RT/finite",
+   "label": "Representations of finite groups",
+   "short": "Finite group reps",
+   "arxiv": "math.RT",
+   "area": "finite",
+   "roadmaps": [
+    "TauCetiRoadmap/RepresentationTheory",
+    "TauCetiRoadmap/RepresentationTheory/CharacterTheory",
+    "TauCetiRoadmap/RepresentationTheory/InductionRestriction",
+    "TauCetiRoadmap/RepresentationTheory/ModularInduction",
+    "TauCetiRoadmap/RepresentationTheory/SchurWeyl"
+   ]
+  },
+  {
+   "id": "math.RT/algebras",
+   "label": "Quivers, associative algebras and categorification",
+   "short": "Quivers & algebras",
+   "arxiv": "math.RT",
+   "area": "algebras",
+   "roadmaps": [
+    "TauCetiRoadmap/GrothendieckEulerForms",
+    "TauCetiRoadmap/RepresentationTheory/ArtinAlgebras",
+    "TauCetiRoadmap/RepresentationTheory/QuiverRepresentations",
+    "TauCetiRoadmap/RepresentationTheory/SemisimpleAlgebras",
+    "TauCetiRoadmap/StablePeriodicCurved",
+    "TauCetiRoadmap/ZigzagPreprojective"
+   ]
+  },
+  {
+   "id": "math.RT/lie",
+   "label": "Lie theory and algebraic groups",
+   "short": "Lie theory",
+   "arxiv": "math.RT",
+   "area": "lie",
+   "roadmaps": [
+    "TauCetiRoadmap/AffineLieAlgebras",
+    "TauCetiRoadmap/KacMoody",
+    "TauCetiRoadmap/NilpotentOrbits",
+    "TauCetiRoadmap/QuantumEnvelopingAlgebras",
+    "TauCetiRoadmap/ReductiveGroupsPartII",
+    "TauCetiRoadmap/ReflectionInvariantTheory",
+    "TauCetiRoadmap/RepresentationTheory/AdoIwasawa",
+    "TauCetiRoadmap/RepresentationTheory/ClassicalGroups",
+    "TauCetiRoadmap/RepresentationTheory/CompactGroups",
+    "TauCetiRoadmap/RepresentationTheory/LieGroups",
+    "TauCetiRoadmap/RepresentationTheory/LieHighestWeight",
+    "TauCetiRoadmap/RepresentationTheory/RootSystems",
+    "TauCetiRoadmap/RepresentationTheory/SpinRepresentations"
+   ]
+  },
+  {
+   "id": "math.RT/other",
+   "label": "Other representation theory",
+   "short": "Other representation theory",
+   "arxiv": "math.RT",
+   "area": "other",
+   "roadmaps": [
+    "TauCetiRoadmap/GeometricRepresentationCategories"
+   ]
+  }
+ ],
+ "fields": [
+  {
+   "id": "math.NT",
+   "label": "Number Theory (math.NT)",
+   "areas": [
+    "math.NT/automorphic",
+    "math.NT/analytic",
+    "math.NT/algebraic",
+    "math.NT/curves",
+    "math.NT/other"
+   ]
+  },
+  {
+   "id": "math.AG",
+   "label": "Algebraic Geometry (math.AG)",
+   "areas": [
+    "math.AG/adic",
+    "math.AG/etale",
+    "math.AG/hodge",
+    "math.AG/birational",
+    "math.AG/moduli",
+    "math.AG/foundations",
+    "math.AG/other"
+   ]
+  },
+  {
+   "id": "math.RT",
+   "label": "Representation Theory (math.RT)",
+   "areas": [
+    "math.RT/finite",
+    "math.RT/algebras",
+    "math.RT/lie",
+    "math.RT/other"
+   ]
+  }
+ ]
+}

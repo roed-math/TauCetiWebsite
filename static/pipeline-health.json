@@ -1,0 +1,850 @@
+{
+ "schema_version": 5,
+ "repo": "TauCetiProject/TauCeti",
+ "generated_at": "2026-11-04T23:27:53.315510Z",
+ "snapshot_fetched_at": "2026-11-04T23:27:53.315510Z",
+ "window_hours": 24.0,
+ "baseline_hours": 336.0,
+ "observable_window_hours": 24.0,
+ "observable_baseline_hours": 336.0,
+ "opened_per_hour": 31.25,
+ "baseline_opened_per_hour": 23.54,
+ "merged_per_hour": 21.08,
+ "baseline_merged_per_hour": 18.87,
+ "merged_count": 506,
+ "baseline_merged_count": 6339,
+ "opened_count": 750,
+ "baseline_opened_count": 7908,
+ "open_prs": 1800,
+ "open_prs_without_a_lifecycle_label": 0,
+ "merge_readiness": {
+  "labelled_ready": 1355,
+  "verified_eligible": 1381,
+  "blocked": 376,
+  "unknown": 0,
+  "unverified_ready": 0,
+  "label_drift": [
+   {
+    "pr": 25412,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 25692,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 25809,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 00f3d79; TauCeti/+root only"
+   },
+   {
+    "pr": 25966,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 26078,
+    "label": "awaiting-CI",
+    "actual": "awaiting-review",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 26088,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 9d40ac0; TauCeti/+root only"
+   },
+   {
+    "pr": 26358,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 220d615; TauCeti/+root only"
+   },
+   {
+    "pr": 26465,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 26780,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27184,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27307,
+    "label": "awaiting-CI",
+    "actual": "awaiting-review",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27323,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 365c87d; TauCeti/+root only"
+   },
+   {
+    "pr": 27407,
+    "label": "ready-to-merge",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27448,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on d6ade8b; TauCeti/+root only"
+   },
+   {
+    "pr": 27455,
+    "label": "awaiting-CI",
+    "actual": "awaiting-review",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27529,
+    "label": "awaiting-author",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 998f565; TauCeti/+root only"
+   },
+   {
+    "pr": 27573,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27658,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27659,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27660,
+    "label": "awaiting-author",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 3210775; TauCeti/+root only"
+   },
+   {
+    "pr": 27673,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27674,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27680,
+    "label": "awaiting-review",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27686,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27690,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27714,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27725,
+    "label": "ready-to-merge",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27740,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27750,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27777,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27779,
+    "label": "ready-to-merge",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27790,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27791,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27794,
+    "label": "awaiting-review",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on e14a9bb; TauCeti/+root only"
+   },
+   {
+    "pr": 27800,
+    "label": "awaiting-review",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27801,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27803,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27804,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 69a234a; TauCeti/+root only"
+   },
+   {
+    "pr": 27805,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27813,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27815,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 9ae2caf; TauCeti/+root only"
+   },
+   {
+    "pr": 27826,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27835,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27837,
+    "label": "awaiting-review",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27845,
+    "label": "awaiting-review",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on a55ee92; TauCeti/+root only"
+   },
+   {
+    "pr": 27851,
+    "label": "ci-failed",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27852,
+    "label": "awaiting-review",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on bb62592; TauCeti/+root only"
+   },
+   {
+    "pr": 27859,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27866,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27867,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 2c350b1; TauCeti/+root only"
+   },
+   {
+    "pr": 27871,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 5675e91; TauCeti/+root only"
+   },
+   {
+    "pr": 27872,
+    "label": "awaiting-author",
+    "actual": "awaiting-review",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27878,
+    "label": "awaiting-author",
+    "actual": "ci-failed",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27883,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27888,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27900,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27901,
+    "label": "awaiting-review",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27904,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on a31cad6; TauCeti/+root only"
+   },
+   {
+    "pr": 27905,
+    "label": "awaiting-author",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on f82c0d7; TauCeti/+root only"
+   },
+   {
+    "pr": 27907,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 7d1ae38; TauCeti/+root only"
+   },
+   {
+    "pr": 27910,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on a47216a; TauCeti/+root only"
+   },
+   {
+    "pr": 27911,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on f055747; TauCeti/+root only"
+   },
+   {
+    "pr": 27912,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27913,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27918,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 6cb614c; TauCeti/+root only"
+   },
+   {
+    "pr": 27919,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27922,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27923,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27924,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27925,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27934,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27974,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 27990,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 27994,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 28000,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on ee4ed5b; TauCeti/+root only"
+   },
+   {
+    "pr": 28005,
+    "label": "awaiting-review",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 8a904fe; TauCeti/+root only"
+   },
+   {
+    "pr": 28030,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 28035,
+    "label": "ci-failed",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 28058,
+    "label": "awaiting-author",
+    "actual": "awaiting-CI",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 28065,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on dd3ae9f; TauCeti/+root only"
+   },
+   {
+    "pr": 28067,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 5d06bf0; TauCeti/+root only"
+   },
+   {
+    "pr": 28069,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 96b6066; TauCeti/+root only"
+   },
+   {
+    "pr": 28071,
+    "label": "awaiting-author",
+    "actual": "awaiting-review",
+    "reason": "no scoreboard comment for the current head; refusing"
+   },
+   {
+    "pr": 28072,
+    "label": "awaiting-author",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on c0cba8e; TauCeti/+root only"
+   },
+   {
+    "pr": 28077,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 4708c47; TauCeti/+root only"
+   },
+   {
+    "pr": 28079,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   },
+   {
+    "pr": 28083,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 9cf7495; TauCeti/+root only"
+   },
+   {
+    "pr": 28087,
+    "label": "awaiting-CI",
+    "actual": "ready-to-merge",
+    "reason": "all rubrics green on 2d4bbf1; TauCeti/+root only"
+   },
+   {
+    "pr": 28088,
+    "label": "awaiting-CI",
+    "actual": "awaiting-author",
+    "reason": "the newest completed scoreboard for the current head is not all-green; refusing"
+   }
+  ],
+  "queue": {
+   "known": true,
+   "numbers": [],
+   "reservation_holder": null
+  },
+  "checked_at": 1793837560,
+  "eligible_queued": 0,
+  "eligible_not_queued": 1381
+ },
+ "cause": null,
+ "stages": [
+  {
+   "stage": "awaiting-CI",
+   "owned_by_project": true,
+   "depth": 186,
+   "label_depth": 217,
+   "oldest_waiting_hours": 20.6,
+   "waiting_count": 164,
+   "median_waiting_hours": 3.47,
+   "p90_waiting_hours": 15.62,
+   "entered_per_hour": 91.29,
+   "left_per_hour": 83.42,
+   "baseline_entered_per_hour": 60.03,
+   "baseline_left_per_hour": 60.6,
+   "left_count": 2002,
+   "baseline_left_count": 20363,
+   "dwell_completions": 1974,
+   "baseline_dwell_completions": 20143,
+   "dwell_cohort": 2191,
+   "baseline_dwell_cohort": 20171,
+   "median_dwell_hours": 0.41,
+   "baseline_median_dwell_hours": 1.12,
+   "stall_horizon_hours": 2.24,
+   "stall_horizon_surviving": 0.18,
+   "stall_horizon_at_risk": 350
+  },
+  {
+   "stage": "awaiting-review",
+   "owned_by_project": true,
+   "depth": 5,
+   "label_depth": 8,
+   "oldest_waiting_hours": 0.0,
+   "waiting_count": 0,
+   "median_waiting_hours": null,
+   "p90_waiting_hours": null,
+   "entered_per_hour": 69.54,
+   "left_per_hour": 69.79,
+   "baseline_entered_per_hour": 35.54,
+   "baseline_left_per_hour": 35.51,
+   "left_count": 1675,
+   "baseline_left_count": 11932,
+   "dwell_completions": 1661,
+   "baseline_dwell_completions": 11927,
+   "dwell_cohort": 1669,
+   "baseline_dwell_cohort": 11941,
+   "median_dwell_hours": 0.16,
+   "baseline_median_dwell_hours": 0.21,
+   "stall_horizon_hours": 0.42,
+   "stall_horizon_surviving": 0.08,
+   "stall_horizon_at_risk": 125
+  },
+  {
+   "stage": "review-in-progress",
+   "owned_by_project": true,
+   "depth": 0,
+   "label_depth": 0,
+   "oldest_waiting_hours": 0.0,
+   "waiting_count": 0,
+   "median_waiting_hours": null,
+   "p90_waiting_hours": null,
+   "entered_per_hour": 0.0,
+   "left_per_hour": 0.0,
+   "baseline_entered_per_hour": 6.29,
+   "baseline_left_per_hour": 6.3,
+   "left_count": 0,
+   "baseline_left_count": 2116,
+   "dwell_completions": 0,
+   "baseline_dwell_completions": 2112,
+   "dwell_cohort": 0,
+   "baseline_dwell_cohort": 2112,
+   "median_dwell_hours": null,
+   "baseline_median_dwell_hours": 0.08,
+   "stall_horizon_hours": 0.16,
+   "stall_horizon_surviving": null,
+   "stall_horizon_at_risk": 0
+  },
+  {
+   "stage": "ready-to-merge",
+   "owned_by_project": true,
+   "depth": 1381,
+   "label_depth": 1355,
+   "oldest_waiting_hours": 65.22,
+   "waiting_count": 1352,
+   "median_waiting_hours": 27.52,
+   "p90_waiting_hours": 60.12,
+   "entered_per_hour": 30.92,
+   "left_per_hour": 30.92,
+   "baseline_entered_per_hour": 28.35,
+   "baseline_left_per_hour": 24.37,
+   "left_count": 742,
+   "baseline_left_count": 8187,
+   "dwell_completions": 150,
+   "baseline_dwell_completions": 8171,
+   "dwell_cohort": 742,
+   "baseline_dwell_cohort": 9526,
+   "median_dwell_hours": null,
+   "baseline_median_dwell_hours": 2.41,
+   "stall_horizon_hours": 4.82,
+   "stall_horizon_surviving": 0.87,
+   "stall_horizon_at_risk": 495
+  },
+  {
+   "stage": "needs-human-review",
+   "owned_by_project": true,
+   "depth": 5,
+   "label_depth": 5,
+   "oldest_waiting_hours": 309.62,
+   "waiting_count": 5,
+   "median_waiting_hours": 182.6,
+   "p90_waiting_hours": 308.88,
+   "entered_per_hour": 0.21,
+   "left_per_hour": 0.29,
+   "baseline_entered_per_hour": 0.57,
+   "baseline_left_per_hour": 0.56,
+   "left_count": 7,
+   "baseline_left_count": 187,
+   "dwell_completions": 4,
+   "baseline_dwell_completions": 185,
+   "dwell_cohort": 5,
+   "baseline_dwell_cohort": 192,
+   "median_dwell_hours": 2.71,
+   "baseline_median_dwell_hours": 0.41,
+   "stall_horizon_hours": 0.82,
+   "stall_horizon_surviving": 0.6,
+   "stall_horizon_at_risk": 3
+  },
+  {
+   "stage": "awaiting-dependency",
+   "owned_by_project": false,
+   "depth": 0,
+   "label_depth": 0,
+   "oldest_waiting_hours": 0.0,
+   "waiting_count": 0,
+   "median_waiting_hours": null,
+   "p90_waiting_hours": null,
+   "entered_per_hour": 0.0,
+   "left_per_hour": 0.0,
+   "baseline_entered_per_hour": 0.0,
+   "baseline_left_per_hour": 0.0,
+   "left_count": 0,
+   "baseline_left_count": 0,
+   "dwell_completions": 0,
+   "baseline_dwell_completions": 0,
+   "dwell_cohort": 0,
+   "baseline_dwell_cohort": 0,
+   "median_dwell_hours": null,
+   "baseline_median_dwell_hours": null,
+   "stall_horizon_hours": null,
+   "stall_horizon_surviving": null,
+   "stall_horizon_at_risk": 0
+  },
+  {
+   "stage": "on-hold",
+   "owned_by_project": false,
+   "depth": 3,
+   "label_depth": 3,
+   "oldest_waiting_hours": 516.09,
+   "waiting_count": 3,
+   "median_waiting_hours": 498.52,
+   "p90_waiting_hours": 512.58,
+   "entered_per_hour": 0.0,
+   "left_per_hour": 0.04,
+   "baseline_entered_per_hour": 0.17,
+   "baseline_left_per_hour": 0.19,
+   "left_count": 1,
+   "baseline_left_count": 65,
+   "dwell_completions": 0,
+   "baseline_dwell_completions": 53,
+   "dwell_cohort": 0,
+   "baseline_dwell_cohort": 56,
+   "median_dwell_hours": null,
+   "baseline_median_dwell_hours": 1.07,
+   "stall_horizon_hours": 2.15,
+   "stall_horizon_surviving": null,
+   "stall_horizon_at_risk": 0
+  },
+  {
+   "stage": "ci-failed",
+   "owned_by_project": false,
+   "depth": 15,
+   "label_depth": 16,
+   "oldest_waiting_hours": 169.68,
+   "waiting_count": 14,
+   "median_waiting_hours": 17.88,
+   "p90_waiting_hours": 156.3,
+   "entered_per_hour": 3.54,
+   "left_per_hour": 3.21,
+   "baseline_entered_per_hour": 2.4,
+   "baseline_left_per_hour": 2.42,
+   "left_count": 77,
+   "baseline_left_count": 812,
+   "dwell_completions": 75,
+   "baseline_dwell_completions": 797,
+   "dwell_cohort": 85,
+   "baseline_dwell_cohort": 805,
+   "median_dwell_hours": 0.68,
+   "baseline_median_dwell_hours": 0.93,
+   "stall_horizon_hours": 1.87,
+   "stall_horizon_surviving": 0.14,
+   "stall_horizon_at_risk": 10
+  },
+  {
+   "stage": "merge-check-failed",
+   "owned_by_project": false,
+   "depth": 1,
+   "label_depth": 1,
+   "oldest_waiting_hours": 41.89,
+   "waiting_count": 1,
+   "median_waiting_hours": 41.89,
+   "p90_waiting_hours": 41.89,
+   "entered_per_hour": 0.04,
+   "left_per_hour": 0.04,
+   "baseline_entered_per_hour": 0.0,
+   "baseline_left_per_hour": 0.0,
+   "left_count": 1,
+   "baseline_left_count": 0,
+   "dwell_completions": 1,
+   "baseline_dwell_completions": 0,
+   "dwell_cohort": 1,
+   "baseline_dwell_cohort": 1,
+   "median_dwell_hours": 1.41,
+   "baseline_median_dwell_hours": null,
+   "stall_horizon_hours": null,
+   "stall_horizon_surviving": null,
+   "stall_horizon_at_risk": 0
+  },
+  {
+   "stage": "awaiting-author",
+   "owned_by_project": false,
+   "depth": 161,
+   "label_depth": 152,
+   "oldest_waiting_hours": 222.17,
+   "waiting_count": 129,
+   "median_waiting_hours": 59.68,
+   "p90_waiting_hours": 173.68,
+   "entered_per_hour": 60.62,
+   "left_per_hour": 59.83,
+   "baseline_entered_per_hour": 30.87,
+   "baseline_left_per_hour": 30.89,
+   "left_count": 1436,
+   "baseline_left_count": 10379,
+   "dwell_completions": 1382,
+   "baseline_dwell_completions": 10240,
+   "dwell_cohort": 1455,
+   "baseline_dwell_cohort": 10373,
+   "median_dwell_hours": 0.42,
+   "baseline_median_dwell_hours": 0.77,
+   "stall_horizon_hours": 1.54,
+   "stall_horizon_surviving": 0.1,
+   "stall_horizon_at_risk": 135
+  }
+ ],
+ "anomalies": [
+  {
+   "stage": "awaiting-CI",
+   "depth": 186,
+   "growth_per_hour": 7.88,
+   "growth_margin_per_hour": 4.56,
+   "filling": true,
+   "stalled": false,
+   "added_drain_hours": 3.12,
+   "slowdown_factor": 0.36,
+   "surviving_at_stall_horizon": 0.18,
+   "why": "arriving at 91.29/h and leaving at 83.42/h, 189 more in than out, which is 3.1h of extra work at its normal pace, so it is filling faster than it drains"
+  },
+  {
+   "stage": "ready-to-merge",
+   "depth": 1381,
+   "growth_per_hour": 0.0,
+   "growth_margin_per_hour": 1.55,
+   "filling": false,
+   "stalled": true,
+   "added_drain_hours": 0.0,
+   "slowdown_factor": null,
+   "surviving_at_stall_horizon": 0.87,
+   "why": "87% of the spells that began in it are still running at 4.8h, 2x its 2.4h normal dwell"
+  }
+ ]
+}

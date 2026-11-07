@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Health — Tau Ceti</title>
+  <meta name="description" content="Internal health of the Tau Ceti pipeline: pull-request flow, where pull requests wait, how long the roadmap work will last, and CI.">
+  <script>try { var t = localStorage.getItem('tauceti:theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="icon" href="static/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/img/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="static/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="static/sitebar.css?v=20261107075659">
+  <link rel="stylesheet" href="static/style.css?v=20261107075659">
+  <script src="static/js/sitebar.js?v=20261107075659" defer></script>
+  <script src="static/js/common.js?v=20261107075659" defer></script>
+  <script src="static/js/health.js?v=20261107075659" defer></script>
+</head>
+<body data-page="health">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="./"><img src="static/img/header.png" alt="Tau Ceti" width="129" height="32"></a>
+      <div class="nav-end">
+        <nav class="nav-links" id="nav-links" aria-label="Site">
+          <a class="nav-top" href="./">Home</a>
+          <div class="nav-group">
+            <button class="nav-top" type="button" aria-expanded="false" aria-controls="nav-menu-1">Library<svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-menu" id="nav-menu-1">
+              <li><a href="contents.html">Overview</a></li>
+              <li><a href="structure.html">Roadmaps</a></li>
+              <li><a href="examples.html">Examples</a></li>
+              <li><a href="atlas/">Roadmap atlas</a></li>
+              <li><a href="review/">Statement review</a></li>
+              <li><a href="https://taucetiproject.github.io/TauCeti/docs/" rel="noopener">API docs <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+          <div class="nav-group">
+            <button class="nav-top" type="button" aria-expanded="false" aria-controls="nav-menu-2">Contribute<svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-menu" id="nav-menu-2">
+              <li><a href="contribute.html">Quickstart</a></li>
+              <li><a href="contribute/worker.html">Run a worker</a></li>
+              <li><a href="contribute/fleet.html">Run a fleet</a></li>
+              <li><a href="contribute/write-roadmap.html">Write a roadmap</a></li>
+              <li><a href="contribute/review-roadmaps.html">Review roadmaps</a></li>
+              <li><a href="contribute/statements.html">Statement review</a></li>
+            </ul>
+          </div>
+          <div class="nav-group current">
+            <button class="nav-top" type="button" aria-expanded="false" aria-controls="nav-menu-3">Project<svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-menu" id="nav-menu-3">
+              <li><a href="blog/">News</a></li>
+              <li><a href="growth.html">Growth</a></li>
+              <li><a href="people.html">People</a></li>
+              <li><a href="health.html" aria-current="page">Health</a></li>
+              <li><a href="acknowledgments.html">Acknowledgments</a></li>
+            </ul>
+          </div>
+          <a class="nav-top" href="faq.html">FAQ</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+<p class="eyebrow">Internal health</p>
+<h1>How is the pipeline doing?</h1>
+<p class="lede">For operators and maintainers: the flow of pull requests, where they are waiting, how long until the roadmaps run out of work, and the state of CI.</p>
+<p class="freshness" id="ph-meta"></p>
+
+<div class="tiles">
+  <div class="tile loading" data-stat="open"><div class="v">…</div><div class="k">open pull requests</div></div>
+  <div class="tile loading" data-stat="opened"><div class="v">…</div><div class="k">opened per hour, last 24 h</div><div class="d"></div></div>
+  <div class="tile loading" data-stat="merged"><div class="v">…</div><div class="k">merged per hour, last 24 h</div><div class="d"></div></div>
+  <div class="tile loading" data-stat="ready"><div class="v">…</div><div class="k">ready to merge, not yet queued</div><div class="d"></div></div>
+  <div class="tile loading" data-stat="runway"><div class="v">…</div><div class="k">days of roadmap work left, if no new roadmaps</div><div class="d"></div></div>
+</div>
+<div id="diagnosis"></div>
+
+<h2>Where pull requests wait</h2>
+<div class="panel">
+  <h3>Open pull requests by lifecycle stage</h3>
+  <p class="sub">Current depth of each stage, with how long its pull requests have been waiting and how fast they move through it compared with the last fourteen days.</p>
+  <div class="table-wrap" id="stages"><p class="muted">Loading…</p></div>
+</div>
+
+<div class="grid-2">
+  <div class="panel">
+    <h3>Age of open pull requests</h3>
+    <p class="sub">Time since each open pull request was created.</p>
+    <div id="age"><p class="muted">Loading…</p></div>
+  </div>
+  <div class="panel">
+    <h3>Review rounds per pull request</h3>
+    <p class="sub">How many times reviewed pull requests have entered review: <span id="cycles-note"></span></p>
+    <div id="cycles"><p class="muted">Loading…</p></div>
+  </div>
+</div>
+
+<div class="grid-2">
+  <div class="panel">
+    <h3>Merges, trailing seven days</h3>
+    <p class="sub">Pull requests merged in each trailing seven-day window.</p>
+    <div id="merges7"><p class="muted">Loading…</p></div>
+  </div>
+  <div class="panel">
+    <h3>Time from opening to merge</h3>
+    <p class="sub">Median and 90th percentile, trailing seven days, in hours.</p>
+    <div id="latency"><p class="muted">Loading…</p></div>
+  </div>
+</div>
+
+<h2 id="runway">When do we run out of work?</h2>
+<div class="prose">
+  <p id="runway-text">Loading…</p>
+  <p class="small muted">Layers not yet recorded done, divided by the recent pace at which layers are completed (layer completions per added line of Lean, times the last seven days’ growth). Layers differ in difficulty and reports lag the code, so read this as a rough order of magnitude.</p>
+</div>
+<iframe src="static/roadmap-exhaustion.html" title="How long until we run out of roadmap work?" loading="lazy" style="width:100%;height:430px;border:1px solid var(--line);border-radius:12px;background:var(--surface)"></iframe>
+
+<h2>CI</h2>
+<p class="prose" id="ci-now">Loading the CI snapshot…</p>
+<figure class="img"><img data-ci-asset="ci-fleet-72h.svg" src="static/ci-fleet-72h.svg" alt="CI jobs running, queued and waiting over the last 72 hours" loading="lazy"><figcaption>Jobs running, queued and waiting over the last three days, by runner.</figcaption></figure>
+<div>
+  <figure class="img"><img data-ci-asset="ci-failures.svg" src="static/ci-failures.svg" alt="Failed PR builds per day by cause, and the failure rate" loading="lazy"><figcaption>Failed pull-request builds by cause; the dashed line is the failure rate.</figcaption></figure>
+  <figure class="img"><img data-ci-asset="ci-build-duration.svg" src="static/ci-build-duration.svg" alt="Median and 90th-percentile build time per day" loading="lazy"><figcaption>Build time per day: medians solid, 90th percentiles dashed.</figcaption></figure>
+  <figure class="img"><img data-ci-asset="ci-build-wait.svg" src="static/ci-build-wait.svg" alt="Median and 90th-percentile wait for a runner per day" loading="lazy"><figcaption>Wait for a runner per day.</figcaption></figure>
+  <figure class="img"><img data-ci-asset="ci-queue-size.svg" src="static/ci-queue-size.svg" alt="Ready-to-merge pull-request backlog over time" loading="lazy"><figcaption>Ready-to-merge backlog over time.</figcaption></figure>
+</div>
+<p class="small muted">CI charts are drawn by the CI service from <a href="https://github.com/TauCetiProject/TauCetiCI">TauCetiCI</a>, which has the full set and its methodology. Pipeline figures are regenerated every three hours.</p>
+
+  </main>
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>
+        <p class="small muted">An open library of formal mathematics in Lean, written by AI agents along human-curated roadmaps and checked by the Lean kernel. Everything is Apache-2.0.</p>
+        <p class="small muted data-links">The data behind this page, to download: <a href="static/pipeline-health.json" download>pipeline-health.json</a> · <a href="static/pr-stats.json" download>pr-stats.json</a> · <a href="static/roadmap-completion.json" download>roadmap-completion.json</a> · <a href="data/ci-current.json" download>ci-current.json</a>.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="structure.html">Roadmaps</a></li>
+          <li><a href="atlas/">Roadmap atlas</a></li>
+          <li><a href="review/">Tau Ceti Review</a></li>
+          <li><a href="https://taucetiproject.github.io/TauCeti/docs/">API documentation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The project</h4>
+        <ul>
+          <li><a href="blog/">News</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="acknowledgments.html">Acknowledgments</a></li>
+          <li><a href="health.html">Health</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="https://leanprover.zulipchat.com/">Lean Zulip</a></li>
+          <li><a href="faq.html#cite">How to cite</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiWebsite/issues/new">Report a problem with this site</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repositories</h4>
+        <ul>
+          <li><a href="https://github.com/TauCetiProject/TauCeti">TauCeti</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiRoadmap">TauCetiRoadmap</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiReview">TauCetiReview</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiWorker">TauCetiWorker</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

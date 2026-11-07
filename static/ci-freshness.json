@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-05T03:07:55Z",
+  "source": "published-live-reports",
+  "groups": {
+    "fleet": {
+      "source_through": "2026-11-05T02:48:55Z",
+      "coverage": "webhook_observed_with_bounded_recovery",
+      "complete": false,
+      "pending": 0,
+      "gaps": 0,
+      "published_at": "2026-11-05T03:01:55Z",
+      "published_through": "2026-11-05T02:48:55Z",
+      "status": "updated"
+    },
+    "daily": {
+      "source_through": "2026-11-05T02:48:55Z",
+      "coverage": "webhook_observed_with_bounded_recovery",
+      "complete": false,
+      "pending": 0,
+      "gaps": 0,
+      "published_at": "2026-11-05T03:01:55Z",
+      "published_through": "2026-11-05T02:48:55Z",
+      "status": "updated"
+    },
+    "details": {
+      "source_through": "2026-11-05T02:48:55Z",
+      "coverage": "webhook_observed_with_bounded_recovery",
+      "complete": false,
+      "pending": 164,
+      "gaps": 0,
+      "published_at": "2026-11-05T03:01:55Z",
+      "published_through": "2026-11-05T02:48:55Z",
+      "status": "pending"
+    },
+    "queue": {
+      "source_through": "2026-11-04T22:55:10Z",
+      "coverage": "webhook_observed_with_bounded_recovery",
+      "complete": false,
+      "pending": 0,
+      "gaps": 0,
+      "published_at": "2026-11-05T03:01:55Z",
+      "published_through": "2026-11-04T22:55:10Z",
+      "status": "error",
+      "reason": "Published chart group is stale or unavailable",
+      "retained_previous": true
+    },
+    "staging": {
+      "source_through": "2026-11-05T02:48:55Z",
+      "coverage": "webhook_observed_with_bounded_recovery",
+      "complete": false,
+      "pending": 571,
+      "gaps": 0,
+      "published_at": "2026-11-05T03:01:55Z",
+      "published_through": "2026-11-05T02:48:55Z",
+      "status": "pending"
+    }
+  }
+}

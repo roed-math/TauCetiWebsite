@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Roadmap — Tau Ceti</title>
+  <meta name="description" content="One Tau Ceti roadmap: its latest report, the state of each layer, its merged pull requests and the opening of its README.">
+  <script>try { var t = localStorage.getItem('tauceti:theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="icon" href="static/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="static/img/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="static/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="static/sitebar.css?v=20261107075659">
+  <link rel="stylesheet" href="static/style.css?v=20261107075659">
+  <script src="static/js/sitebar.js?v=20261107075659" defer></script>
+  <script src="static/js/common.js?v=20261107075659" defer></script>
+  <script src="static/js/roadmap.js?v=20261107075659" defer></script>
+</head>
+<body data-page="roadmap">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="./"><img src="static/img/header.png" alt="Tau Ceti" width="129" height="32"></a>
+      <div class="nav-end">
+        <nav class="nav-links" id="nav-links" aria-label="Site">
+          <a class="nav-top" href="./">Home</a>
+          <div class="nav-group current">
+            <button class="nav-top" type="button" aria-expanded="false" aria-controls="nav-menu-1">Library<svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-menu" id="nav-menu-1">
+              <li><a href="contents.html">Overview</a></li>
+              <li><a href="structure.html" aria-current="page">Roadmaps</a></li>
+              <li><a href="examples.html">Examples</a></li>
+              <li><a href="atlas/">Roadmap atlas</a></li>
+              <li><a href="review/">Statement review</a></li>
+              <li><a href="https://taucetiproject.github.io/TauCeti/docs/" rel="noopener">API docs <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+          <div class="nav-group">
+            <button class="nav-top" type="button" aria-expanded="false" aria-controls="nav-menu-2">Contribute<svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-menu" id="nav-menu-2">
+              <li><a href="contribute.html">Quickstart</a></li>
+              <li><a href="contribute/worker.html">Run a worker</a></li>
+              <li><a href="contribute/fleet.html">Run a fleet</a></li>
+              <li><a href="contribute/write-roadmap.html">Write a roadmap</a></li>
+              <li><a href="contribute/review-roadmaps.html">Review roadmaps</a></li>
+              <li><a href="contribute/statements.html">Statement review</a></li>
+            </ul>
+          </div>
+          <div class="nav-group">
+            <button class="nav-top" type="button" aria-expanded="false" aria-controls="nav-menu-3">Project<svg class="caret" viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <ul class="nav-menu" id="nav-menu-3">
+              <li><a href="blog/">News</a></li>
+              <li><a href="growth.html">Growth</a></li>
+              <li><a href="people.html">People</a></li>
+              <li><a href="health.html">Health</a></li>
+              <li><a href="acknowledgments.html">Acknowledgments</a></li>
+            </ul>
+          </div>
+          <a class="nav-top" href="faq.html">FAQ</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+<p class="eyebrow" id="crumbs"><a href="structure.html">Roadmaps</a></p>
+<h1 id="rm-title">Roadmap</h1>
+<p class="lede" id="rm-lede"></p>
+<div id="rm-missing"><p class="muted">Loading the roadmap…</p></div>
+
+<div id="rm-page" hidden>
+  <div class="prose rm-glance" id="rm-glance"></div>
+
+  <div class="tiles" id="rm-tiles"></div>
+
+  <div id="rm-example"></div>
+
+  <div class="panel">
+    <h3>Layers</h3>
+    <p class="sub" id="layers-sub"></p>
+    <div id="rm-strip"></div>
+    <div class="legend rm-legend">
+      <span><i style="background:var(--good)"></i>done</span>
+      <span><i style="background:var(--warning)"></i>partial</span>
+      <span><i style="background:var(--seg-untouched)"></i>untouched</span>
+      <span><i style="background:repeating-linear-gradient(135deg,var(--seg-hatch) 0 3px,transparent 3px 6px)"></i>not yet assessed</span>
+      <span><i style="background:var(--link)"></i>archived as complete</span>
+    </div>
+    <ul class="layers rm-layers" id="rm-layers"></ul>
+  </div>
+
+  <div class="panel" id="frontier-panel" hidden>
+    <h3>Next milestones</h3>
+    <p class="sub">From the latest report.</p>
+    <ul class="rm-frontier" id="rm-frontier"></ul>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel">
+      <h3>Pull requests merged per week</h3>
+      <p class="sub" id="weekly-sub">Complete weeks, Monday to Sunday.</p>
+      <div id="rm-weekly"><p class="muted">Loading…</p></div>
+    </div>
+    <div class="panel">
+      <h3>Recently merged</h3>
+      <p class="sub" id="recent-sub"></p>
+      <div id="rm-recent"><p class="muted">Loading…</p></div>
+      <p class="small" id="rm-pr-links"></p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>From the README</h3>
+    <p class="sub">The README’s opening, before its first layer, as written by the roadmap’s authors.</p>
+    <div class="readme-md" id="rm-readme"><p class="muted">Loading the README…</p></div>
+    <p class="small" id="rm-readme-links"></p>
+  </div>
+
+  <div class="panel" id="subs-panel" hidden>
+    <h3>Sub-roadmaps</h3>
+    <p class="sub">Each has its own README, layers and report; their pull requests carry this roadmap’s label.</p>
+    <div class="rm-subs" id="rm-subs"></div>
+  </div>
+</div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>
+        <p class="small muted">An open library of formal mathematics in Lean, written by AI agents along human-curated roadmaps and checked by the Lean kernel. Everything is Apache-2.0.</p>
+        <p class="small muted data-links">The data behind this page, to download: <a href="static/progress.json" download>progress.json</a> · <a href="atlas/tauceti/areas.json" download>areas.json</a> · <a href="data/roadmap-prs.json" download>roadmap-prs.json</a> · <a href="data/roadmap-examples.json" download>roadmap-examples.json</a>.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="structure.html">Roadmaps</a></li>
+          <li><a href="atlas/">Roadmap atlas</a></li>
+          <li><a href="review/">Tau Ceti Review</a></li>
+          <li><a href="https://taucetiproject.github.io/TauCeti/docs/">API documentation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The project</h4>
+        <ul>
+          <li><a href="blog/">News</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="acknowledgments.html">Acknowledgments</a></li>
+          <li><a href="health.html">Health</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="https://leanprover.zulipchat.com/">Lean Zulip</a></li>
+          <li><a href="faq.html#cite">How to cite</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiWebsite/issues/new">Report a problem with this site</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Repositories</h4>
+        <ul>
+          <li><a href="https://github.com/TauCetiProject/TauCeti">TauCeti</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiRoadmap">TauCetiRoadmap</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiReview">TauCetiReview</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiWorker">TauCetiWorker</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
